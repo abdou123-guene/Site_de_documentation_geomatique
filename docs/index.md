@@ -34,6 +34,8 @@ Il a été conçu pour offrir un cadre clair, structuré et facilement accessibl
 
 [🔗 Partage de données avec Chalons 360](https://audc-portail-donnees-supabase.onrender.com)  
 
+[🔗 Hackathon 2026 - Groupe D Toulouse](https://abdou123-guene.github.io/hackathon_portail/)  
+
 ## Queleques contenus disponibles
 
 Le site s’organise en différentes thématiques essentielles :
