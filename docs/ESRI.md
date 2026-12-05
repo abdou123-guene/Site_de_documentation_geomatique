@@ -16,22 +16,6 @@
 
 ---
 
-## Sommaire
-
-1. [Vue d'ensemble](#1-vue-densemble)
-2. [Concepts : formats et types de géodatabase](#2-concepts--formats-et-types-de-géodatabase)
-3. [Types de données et organisation interne](#3-types-de-données-et-organisation-interne)
-4. [Installation des composants](#4-installation-des-composants)
-5. [Vérifier PostgreSQL et tester une connexion](#5-vérifier-postgresql-et-tester-une-connexion)
-6. [Créer la géodatabase d'entreprise](#6-créer-la-géodatabase-dentreprise)
-7. [Utilisateurs, rôles et privilèges](#7-utilisateurs-rôles-et-privilèges)
-8. [Requêtes SQL utiles pour contrôler](#8-requêtes-sql-utiles-pour-contrôler)
-9. [Sécurité et bonnes pratiques](#9-sécurité-et-bonnes-pratiques)
-10. [Problèmes fréquents](#10-problèmes-fréquents)
-11. [Glossaire](#11-glossaire)
-
----
-
 ## 1. Vue d'ensemble
 
 Une **géodatabase d'entreprise** est une géodatabase stockée dans un SGBD relationnel (ici PostgreSQL) et partagée par plusieurs utilisateurs. ArcGIS ajoute au SGBD un **référentiel** (le schéma `sde`) qui gère les classes d'entités, les domaines, la topologie, le versionnement, etc.
