@@ -19,7 +19,7 @@
   <img src="assets/banniere3.png" alt="Webmapping et serveurs">
 </div>
 
-<h1 align="center">Bienvenue sur la documentation en Géomatique</h1>
+<h1 align="center">Toute la géomatique en un seul endroit : guides, méthodes et retours d'expérience.</h1>
 
 ---
 
