@@ -3,6 +3,7 @@
 # Bienvenue sur la documentation en Géomatique
 
 </div>
+
 <img width="2400" height="660" alt="banner_transparent_fond_clair" src="https://github.com/user-attachments/assets/a8d1f34d-9642-4b25-9a2e-e1f8effb6542" />
 
 
