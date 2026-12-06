@@ -1,5 +1,6 @@
 # Bienvenue sur la documentation en Géomatique 
-<img width="1200" height="333" alt="logiciel-sig-qgis-arcgis-cartographie-geomatique-cartoexpert" src="https://github.com/user-attachments/assets/0dc750dc-c27c-45fd-87a3-da3f37b33c5a" />
+<img width="2400" height="660" alt="banner_transparent_fond_clair" src="https://github.com/user-attachments/assets/a8d1f34d-9642-4b25-9a2e-e1f8effb6542" />
+
 
 ---
 
