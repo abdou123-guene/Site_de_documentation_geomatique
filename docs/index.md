@@ -48,7 +48,7 @@ Il a été conçu pour offrir un cadre clair, structuré et facilement accessibl
 
 **Autres sites:**
 
-[🔗 Linked In](https://www.linkedin.com/in/abdouguene/ )  
+[🔗 LinkedIn](https://www.linkedin.com/in/abdouguene/ )  
 
 [🔗 RPubs](https://rpubs.com/abdou96 )  
 
