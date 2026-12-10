@@ -535,6 +535,8 @@ Un traitement automatisé compare le réseau existant (`geo_standards.v_troncon_
 
 ### 7.1 Portail open data, catalogue et NeTEx
 
+[Exemple d'outil de division](https://hitineraires.lorient-agglo.bzh/hitineraire/)
+
 Le dépôt NeTEx est imposé par la réglementation (arrêté du 28 mai 2024). Trois familles de catalogues ont été comparées (GeoNetwork, CKAN ou uData, Opendatasoft). **Préconisation** : faire de **geOrchestra** la source de diffusion (GeoServer pour les services, GeoNetwork pour les fiches), avec Opendatasoft comme vitrine grand public.
 
 ![Architecture de diffusion préconisée](images/07_architecture_diffusion.jpg)
