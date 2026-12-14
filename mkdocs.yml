@@ -23,7 +23,7 @@ nav:
   - Geoserver et diffusion de flux: GeoServer_QGIS_notes.md
   - Page web avec OpenLayers: openlayer_alwaysdata.md
   - Page web avec OpenLayers:ajout point: openlayer_alwaysdata_dessin.md
-  - Automatisation de cartes thématiques sur QGIS: Methodologie_carto_diag_auto.md
+  #- Automatisation de cartes thématiques sur QGIS: Methodologie_carto_diag_auto.md
   - Mise en place Lizmap: lizmap.md
   - Comment utiliser Lizmap ? : formation-lizmap.md
   - Exemple d'intercae pour partager des données: Guide_portail_donnees_AUDC_test_supabase.md
