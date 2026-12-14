@@ -20,7 +20,7 @@ nav:
   - Exemple de MCD interactif: etl/mcd.html
   - Manipulation de données avec commandes GDAL: GDAL_Ubuntu.md
   - Comment structurer une base de données PostGIS?: Guide_structuration_base_PostGIS_AUDC.md
-  - Geoserver et diffusion de flux: GeoServer_QGIS_notes.md
+  #- Geoserver et diffusion de flux: GeoServer_QGIS_notes.md
   - Page web avec OpenLayers: openlayer_alwaysdata.md
   - Page web avec OpenLayers:ajout point: openlayer_alwaysdata_dessin.md
   #- Automatisation de cartes thématiques sur QGIS: Methodologie_carto_diag_auto.md
