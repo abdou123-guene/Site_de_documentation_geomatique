@@ -5,7 +5,6 @@
 
 [🔗 Documentation officielle PostgreSQL](https://www.postgresql.org/docs/)  
 [🔗 Documentation officielle PostGIS](https://postgis.net/documentation/)  
-[🔗 Cours IDGEO 2025/2026](https://supports.idgeo.fr/cpgeom/2025-2027/A3-Admin_bdd/co/BDD_PGIS_tables_distantes.html)
 
 ---
 
