@@ -26,13 +26,7 @@
 ## Auteur:
 
 **GUENE Abdou Lahat**  
-Géomaticien - AUDC Châlons-en-Champagne  
-
-<p align="center">
-  📍 <strong>Adresse :</strong> <a href="https://www.google.com/maps/search/?api=1&query=42+place+de+la+R%C3%A9publique+51000+Ch%C3%A2lons-en-Champagne" target="_blank">42 place de la République, 51000 Châlons-en-Champagne</a>
-  <br>
-  ✉️ <strong>Mail :</strong> <a href="mailto:guenelahad@gmail.com">guenelahad@gmail.com</a>
-</p>
+Géomaticien 
 
 Site développé dans le cadre de l’amélioration continue des outils en géomatique.
 Ce site rassemble l’ensemble des ressources, méthodes et bonnes pratiques utilisées pour la production, la gestion et l’analyse des données géomatiques intéressantes.  
@@ -68,7 +62,6 @@ Le site s’organise en différentes thématiques essentielles :
 
 - *D’autres rubriques seront ajoutées progressivement : Base de données, GDAL, télédétection, traitements Python, métadonnées, etc.*
 
-<img width="1254" height="1254" alt="ChatGPT Image 5 oct  2026, 14_10_52" src="https://github.com/user-attachments/assets/5ca73a4a-1f64-408f-9a6a-9c6d735fa429" />
 
 
 
