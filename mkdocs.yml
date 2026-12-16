@@ -24,7 +24,7 @@ nav:
   - Page web avec OpenLayers: openlayer_alwaysdata.md
   - Page web avec OpenLayers:ajout point: openlayer_alwaysdata_dessin.md
   #- Automatisation de cartes thématiques sur QGIS: Methodologie_carto_diag_auto.md
-  - Mise en place Lizmap: lizmap.md
+  #- Mise en place Lizmap: lizmap.md
   - Comment utiliser Lizmap ? : formation-lizmap.md
   - Exemple d'interface pour partager des données: Guide_portail_donnees_AUDC_test_supabase.md
   - Cartographie avec Rstudio: rstudio_geomatique.md
